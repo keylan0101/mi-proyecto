@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+ font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left-panel {
+  flex: 1;
+  background: linear-gradient(to right, #4a90e2, #89c4f4);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.left-panel h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.left-panel p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.form-box {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.form-box h9 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: rgb(0, 0, 0);
+}
+
+.form-box p {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #3b44f6;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.form-box .register-btn {
+  background-color: #888;
+}
+
+.form-box button:hover {
+  background-color:  #89c4f4;
+}
+
+.mensaje-error {
+  color: rgb(0, 0, 0);
+  margin-top: 10px;
+}
